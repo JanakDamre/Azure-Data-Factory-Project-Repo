@@ -1,0 +1,16 @@
+{
+	"name": "prod-adf-server-for-data",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7665d4e9-f35e-42b8-9237-8ed2bd036fba",
+		"tenantId": "94f8b86a-50d1-499d-bea6-fc693a5c67a4"
+	}
+}
