@@ -1,0 +1,33 @@
+{
+	"name": "Dataset_for_second_sink",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Linked_for_first_adls",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"Allfiles": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().Allfiles",
+					"type": "Expression"
+				},
+				"folderPath": "CSV file",
+				"fileSystem": "Reporting"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

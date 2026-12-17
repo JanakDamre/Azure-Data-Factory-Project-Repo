@@ -1,0 +1,16 @@
+{
+	"name": "qa-adf-server-for-data-migration",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "99be48c5-7d05-4a51-9933-43cb386cf2b9",
+		"tenantId": "94f8b86a-50d1-499d-bea6-fc693a5c67a4"
+	}
+}
